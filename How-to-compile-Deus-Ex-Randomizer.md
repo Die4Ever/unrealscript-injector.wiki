@@ -14,7 +14,14 @@ You'll need to clone 3 repos
 In the `deus-ex-randomizer` folder, copy the file `compiler_settings.example.json` to `compiler_settings.json` and modify the paths. You really only need to mess with the `"default"` profile
 
 * `"out_dir"` will be the output directory, initially you will need to make this as a full copy of the game. The System folder in this copy of the game needs to have UCC.exe in it. This is where you will play your builds.
-  * Extract the code by using UnrealEd to Export All Classes, or I think UCC can do it with `ucc batchexport`, and copy the resulting code to `source_path`
+  * On Windows/Bottles:
+    * Use UnrealEd to extract original code with "Export All Classes"
+    * Copy the resulting .uc source code files to `source_path`
+  * On Linux:
+    * Install WINE like: `sudo apt install wine64` or similar
+    * Download Hanfling's HTK: http://coding.hanfling.de/launch/release/HTK-20160618.zip
+    * run `wine System/UCC.exe fullbatchexport DeusEx.u "..\tmp"`
+    * Copy the resulting .uc source code files from `..\tmp` to `source_path/DeusEx/Classes/`
 * `"source_path"` will be your unmodified game code (don't need the whole game just the code, so it doesn't need the Maps, Music, or System folders)
 
 -----------
