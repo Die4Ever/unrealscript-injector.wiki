@@ -17,7 +17,7 @@ In the `deus-ex-randomizer` folder, copy the file `compiler_settings.example.jso
   * On Windows/Bottles:
     * Use UnrealEd to extract original code with "Export All Classes"
     * Copy the resulting .uc source code files to `source_path`
-  * On Linux:
+  * On Linux: (can do this on Windows too, just skip the WINE)
     * Install WINE like: `sudo apt install wine64` or similar
     * Download Hanfling's HTK: http://coding.hanfling.de/launch/release/HTK-20160618.zip
     * run `wine System/UCC.exe fullbatchexport DeusEx.u "..\tmp"`
