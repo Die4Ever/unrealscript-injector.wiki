@@ -29,3 +29,7 @@ In the `deus-ex-randomizer` folder, copy the file `compiler_settings.example.jso
 From within the `deus-ex-randomizer` folder (the current working directory is important because this is how it finds the `compiler_settings.json` and `compiler_settings.default.json` files)
 * Run the command `python ..\unrealscript-injector\compiler.py` (again, the `..\` is important)
 * Type in `default` to compile that profile (the vanilla version of DXRando)
+
+---
+
+You will also want the test v3.5.2 save file in your game's Save folder (not SaveDXRando and not in Documents, the tests run with UCC.exe not Kentie's DeusExe or any launcher like that.) [Save0001.zip](https://github.com/user-attachments/files/20598060/Save0001.zip)
