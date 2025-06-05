@@ -1,3 +1,5 @@
+# Prereqs
+
 You'll need to clone 3 repos
 
 1. https://github.com/Die4Ever/deus-ex-randomizer
@@ -9,7 +11,7 @@ You'll need to clone 3 repos
     * [download here](http://download.microsoft.com/download/vb50pro/utility/1/win98/EN-US/Msvbvm50.exe)
     * (you can open `Msvbvm50.exe` with something like 7zip to get the individual `msvbvm50.dll` file)
 
-----------
+# Organizing the code
 
 In the `deus-ex-randomizer` folder, copy the file `compiler_settings.example.json` to `compiler_settings.json` and modify the paths. You really only need to mess with the `"default"` profile
 
@@ -24,12 +26,12 @@ In the `deus-ex-randomizer` folder, copy the file `compiler_settings.example.jso
     * Copy the resulting .uc source code files from `..\tmp` to `source_path/DeusEx/Classes/`
 * `"source_path"` will be your unmodified game code (don't need the whole game just the code, so it doesn't need the Maps, Music, or System folders)
 
------------
+# Compiling
 
 From within the `deus-ex-randomizer` folder (the current working directory is important because this is how it finds the `compiler_settings.json` and `compiler_settings.default.json` files)
 * Run the command `python ..\unrealscript-injector\compiler.py` (again, the `..\` is important)
 * Type in `default` to compile that profile (the vanilla version of DXRando)
 
----
+# Automated test for savegame compatibility (optional)
 
 You will also want the test v3.5.2 save file in your game's Save folder (not SaveDXRando and not in Documents, the tests run with UCC.exe not Kentie's DeusExe or any launcher like that.) [Save0001.zip](https://github.com/user-attachments/files/20598060/Save0001.zip)
