@@ -21,8 +21,10 @@ In the `deus-ex-randomizer` folder, copy the file `compiler_settings.example.jso
     * Copy the resulting .uc source code files to `source_path`
   * On Linux: (can do this on Windows too, just skip the WINE)
     * Install WINE like: `sudo apt install wine64` or similar
-    * Download Hanfling's HTK: http://coding.hanfling.de/launch/release/HTK-20160618.zip
-    * run `wine System/UCC.exe fullbatchexport DeusEx.u "..\tmp"`
+    * Download Hanfling's HTK
+      * http://coding.hanfling.de/launch/release/HTK-20160618.zip
+      * Mirror: [HTK-20160618.zip](https://github.com/user-attachments/files/21112582/HTK-20160618.zip)
+    * Run `wine System/UCC.exe fullbatchexport DeusEx.u "..\tmp"`
     * Copy the resulting .uc source code files from `..\tmp` to `source_path/DeusEx/Classes/`
 * `"source_path"` will be your unmodified game code (don't need the whole game just the code, so it doesn't need the Maps, Music, or System folders)
 
