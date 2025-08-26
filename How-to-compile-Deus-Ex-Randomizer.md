@@ -15,7 +15,7 @@ You'll need to clone 3 repos
 
 In the `deus-ex-randomizer` folder, copy the file `compiler_settings.example.json` to `compiler_settings.json` and modify the paths. You really only need to mess with the `"default"` profile
 
-* `"out_dir"` will be the output directory, initially you will need to make this as a full copy of the game. The System folder in this copy of the game needs to have UCC.exe in it. This is where you will play your builds.
+* `"out_dir"` will be the output directory, the compiler will modify and delete many files in here so be careful. Initially you will need to make this as a full copy of the game. The System folder in this copy of the game needs to have UCC.exe in it. This is where you will play your builds.
   * On Windows/Bottles:
     * Use UnrealEd to extract original code with "Export All Classes"
     * Copy the resulting source code folders to `source_path`
