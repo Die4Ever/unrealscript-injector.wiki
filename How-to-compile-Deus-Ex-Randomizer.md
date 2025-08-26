@@ -18,20 +18,20 @@ In the `deus-ex-randomizer` folder, copy the file `compiler_settings.example.jso
 * `"out_dir"` will be the output directory, initially you will need to make this as a full copy of the game. The System folder in this copy of the game needs to have UCC.exe in it. This is where you will play your builds.
   * On Windows/Bottles:
     * Use UnrealEd to extract original code with "Export All Classes"
-    * Copy the resulting .uc source code files to `source_path`
+    * Copy the resulting source code folders to `source_path`
   * On Linux: (can do this on Windows too, just skip the WINE)
     * Install WINE like: `sudo apt install wine64` or similar
     * Download Hanfling's HTK
       * http://coding.hanfling.de/launch/release/HTK-20160618.zip
       * Mirror: [HTK-20160618.zip](https://github.com/user-attachments/files/21112582/HTK-20160618.zip)
     * Run `wine System/UCC.exe fullbatchexport DeusEx.u "..\tmp"`
-    * Copy the resulting .uc source code files from `..\tmp` to `source_path/DeusEx/Classes/`
+    * Copy the resulting source code folders from `../tmp` to `source_path/DeusEx/Classes/`
 * `"source_path"` will be your unmodified game code (don't need the whole game just the code, so it doesn't need the Maps, Music, or System folders)
 
 # Compiling
 
-From within the `deus-ex-randomizer` folder (the current working directory is important because this is how it finds the `compiler_settings.json` and `compiler_settings.default.json` files)
-* Run the command `python ..\unrealscript-injector\compiler.py` (again, the `..\` is important)
+From within the `deus-ex-randomizer\src\` folder (the current working directory is important because this is how it finds the `compiler_settings.json` and `compiler_settings.default.json` files)
+* Run the command `python ..\..\unrealscript-injector\compiler.py` (again, the `..\..\` is important)
 * Type in `default` to compile that profile (the vanilla version of DXRando)
 
 # Automated test for savegame compatibility (optional)
