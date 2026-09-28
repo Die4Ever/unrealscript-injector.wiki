@@ -20,7 +20,7 @@ In the `deus-ex-randomizer` folder, copy the file `compiler_settings.example.jso
     * Use UnrealEd to extract original code with "Export All Classes"
     * Copy the resulting source code folders to `source_path`
   * On Linux: (can do this on Windows too, just skip the WINE)
-    * Install WINE like: `sudo apt install wine64` or similar
+    * Install WINE like: `sudo apt install wine` or similar
     * Download Hanfling's HTK
       * http://coding.hanfling.de/launch/release/HTK-20160618.zip
       * Mirror: [HTK-20160618.zip](https://github.com/user-attachments/files/21112582/HTK-20160618.zip)
